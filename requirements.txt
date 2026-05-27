@@ -1,0 +1,8 @@
+# House Price Predictor — dependencies
+# Install with:  pip install -r requirements.txt
+
+tensorflow>=2.13.0
+scikit-learn>=1.3.0     # dataset + StandardScaler + train_test_split
+numpy>=1.24.0
+matplotlib>=3.7.0
+pandas>=2.0.0           # only needed by predict.py --csv option
